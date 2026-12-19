@@ -1,0 +1,149 @@
+{
+  "version": 3,
+  "refresh_interval_hours": 24,
+  "epg_sources": [],
+  "withdrawn_channels": [],
+  "sources": [
+    {
+      "id": "ivory_coast",
+      "name": "C�te d�Ivoire",
+      "url": "https://iptv-org.github.io/iptv/countries/ci.m3u",
+      "enabled": true,
+      "priority": 1,
+      "country": "CI",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "africa",
+      "name": "Afrique",
+      "url": "https://iptv-org.github.io/iptv/regions/afr.m3u",
+      "enabled": true,
+      "priority": 2,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "international",
+      "name": "International",
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "enabled": true,
+      "priority": 3,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "francophone",
+      "name": "Francophonie",
+      "url": "https://iptv-org.github.io/iptv/languages/fra.m3u",
+      "enabled": true,
+      "priority": 4,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "sport",
+      "name": "Sport",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "enabled": true,
+      "priority": 5,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "movies",
+      "name": "Cin�ma",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "enabled": true,
+      "priority": 6,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "news",
+      "name": "Actualit�s",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "enabled": true,
+      "priority": 7,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "music",
+      "name": "Musique",
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
+      "enabled": true,
+      "priority": 8,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "documentary",
+      "name": "Documentaires",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+      "enabled": true,
+      "priority": 9,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    },
+    {
+      "id": "kids",
+      "name": "Jeunesse",
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+      "enabled": true,
+      "priority": 10,
+      "country": "",
+      "rights": {
+        "status": "unverified",
+        "evidence_url": ""
+      },
+      "access_mode": "public_links",
+      "provenance_url": "https://github.com/iptv-org/iptv#legal"
+    }
+  ],
+  "configuration_url": "https://raw.githubusercontent.com/Adamajn/fdgroup-android-releases/main/demsy/sources.json"
+}
