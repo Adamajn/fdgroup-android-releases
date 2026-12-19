@@ -6,7 +6,7 @@
   "sources": [
     {
       "id": "ivory_coast",
-      "name": "C�te d�Ivoire",
+      "name": "Côte d’Ivoire",
       "url": "https://iptv-org.github.io/iptv/countries/ci.m3u",
       "enabled": true,
       "priority": 1,
@@ -76,7 +76,7 @@
     },
     {
       "id": "movies",
-      "name": "Cin�ma",
+      "name": "Cinéma",
       "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
       "enabled": true,
       "priority": 6,
@@ -90,7 +90,7 @@
     },
     {
       "id": "news",
-      "name": "Actualit�s",
+      "name": "Actualités",
       "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
       "enabled": true,
       "priority": 7,
